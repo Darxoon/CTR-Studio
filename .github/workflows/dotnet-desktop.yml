@@ -2,9 +2,9 @@ name: CTR Studio
 
 on:
   push:
-    branches: ["main"]
+    branches: ["linux-ci"]
   pull_request:
-    branches: ["main"]
+    branches: ["linux-ci"]
 
 jobs:
   build-windows:
